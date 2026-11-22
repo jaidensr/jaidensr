@@ -10,6 +10,9 @@
 <p align="center">
   $\color{F6F2E4}{\text{I love my bff Fluixon ♡.}}$
 </p>
+<p align="center">
+  $\color{F6F2E4}{\text{I love him so muchh <3 .}}$
+</p>
 
 ![polarity](https://files.catbox.moe/om67sl.png)
 
