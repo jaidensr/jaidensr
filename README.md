@@ -25,6 +25,4 @@
   <img src="https://files.catbox.moe/r6ws67.gif" width="30">
 </p>
 
-<p align="center">
-  $\color{F6F2E4}{\text{https://itslie.atabook.org/}}$
-</p>
+
