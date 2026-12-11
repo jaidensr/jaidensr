@@ -25,8 +25,8 @@
   <img src="https://files.catbox.moe/r6ws67.gif" width="30">
 </p>
 
- [atabook](https://itslie.atabook.org/)  ${\color{F6F2E4}}$ [rentry](https://rentry.co/averysss) 
-${\color{F6F2E4}}$ [straw](https://jaidensr.straw.page/) 
-${\color{F6F2E4}}$ [pronouns](https://pronombr.es/@Jaidensr_) 
+ [atabook](https://itslie.atabook.org/)   [rentry](https://rentry.co/averysss) 
+ [straw](https://jaidensr.straw.page/) 
+ [pronouns](https://pronombr.es/@Jaidensr_) 
 
 
