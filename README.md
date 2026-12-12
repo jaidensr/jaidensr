@@ -21,7 +21,11 @@
 
 
 <p align="center">
-  <img src="https://files.catbox.moe/u337sx.png" width="300">
+  $\color{F6F2E4}{\text{♥︎}}$
+</p>
+<p align="center">
+  $\color{F6F2E4}{\text{jaide ou sappy}}$
+</p>
 </p>
 <p align="center">
   $\color{F6F2E4}{\text{any pronouns}}$
@@ -33,7 +37,7 @@
 ![texthere](https://files.catbox.moe/f477k3.png)
 
 <p align="center">
-  $\color{F6F2E4}{\text{I love my mapicc ♡t}}$
+  $\color{F6F2E4}{\text{I love my mapicc ♡}}$
 </p>
 
 
