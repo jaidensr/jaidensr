@@ -19,26 +19,23 @@
 ![texthere](https://files.catbox.moe/godmlr.png) 
 
 
-<p align="center">
-  $\color{F6F2E4}{\text{textext}}$
-</p>
 
+<p align="center">
+  <img src="https://files.catbox.moe/u337sx.png" width="300">
+</p>
+<p align="center">
+  $\color{F6F2E4}{\text{any pronouns}}$
+</p>
+<p align="center">
+  $\color{F6F2E4}{\text{15y}}$
+</p>
 
 ![texthere](https://files.catbox.moe/f477k3.png)
 
 <p align="center">
-  $\color{F6F2E4}{\text{textext}}$
+  $\color{F6F2E4}{\text{I love my mapicc ♡t}}$
 </p>
 
 
 ![texthere](https://files.catbox.moe/3u65u7.png)
 
-<p align="center">
-  $\color{F6F2E4}{\text{★}}$
-</p>
-<p align="center">
-  $\color{F6F2E4}{\text{★}}$
-</p>
-<p align="center">
-  $\color{F6F2E4}{\text{★}}$
-</p>
