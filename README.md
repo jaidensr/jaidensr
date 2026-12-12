@@ -42,4 +42,10 @@
 
 
 ![texthere](https://files.catbox.moe/3u65u7.png)
-
+[atabook](https://itslie.atabook.org/)   [rentry](https://rentry.co/averysss) 
+ [straw](https://jaidensr.straw.page/) 
+ [pronouns](https://pronombr.es/@Jaidensr_)
+ <p align="center">
+  <p align="center">
+  $\color{F6F2E4}{\text{♥︎}}$
+</p>
